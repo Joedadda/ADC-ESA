@@ -1,46 +1,76 @@
-# Welcome to your Expo app 👋
+# Timba - Mood-Based Playlist Generator 🎵
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native app built with Expo that generates curated playlists based on your mood input.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Mood Input**: Tell the app how you're feeling using natural language
+- **Quick Suggestions**: Tap preset mood options like "Happy", "Chill", "Energetic"
+- **Playlist Generation**: Get curated playlists that match your vibe
+- **Simple Playback**: Basic play/pause and skip controls
+- **Clean Design**: Minimalist iOS-style interface
 
+## Tech Stack
+
+- **React Native** with Expo Router for navigation
+- **TypeScript** for type safety
+- **Expo CLI** for development and building
+- **React Native components** for UI (no external libraries)
+- **Ionicons** for icons
+
+## Getting Started
+
+1. Install dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. Start the development server:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Open the app:
+   - Press `i` to open in iOS Simulator
+   - Press `a` to open in Android Emulator  
+   - Scan QR code with Expo Go app on your device
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app/
+├── (tabs)/           # Tab navigation screens
+│   ├── index.tsx     # Home/welcome screen
+│   └── explore.tsx   # Explore tab
+├── mood-input.tsx    # Mood input screen
+├── _layout.tsx       # Root layout
+└── modal.tsx         # Modal screen
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Development
 
-## Learn more
+The app uses Expo Router for file-based navigation. Key screens:
 
-To learn more about developing your project with Expo, look at the following resources:
+- **Home Screen** (`app/(tabs)/index.tsx`): Welcome screen with "Start Vibing" button
+- **Mood Input** (`app/mood-input.tsx`): Main input interface for mood description
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Next Steps
+
+- [ ] Implement playlist preview screen
+- [ ] Add music playback functionality  
+- [ ] Connect to music streaming APIs
+- [ ] Add mood-based playlist generation logic
+- [ ] Implement user preferences and history
+
+## Design System
+
+- **Colors**: #333333 (text), #007AFF (primary), #aaaaaa (placeholder)
+- **Typography**: SF Pro fonts, 17px base size
+- **Styling**: iOS design patterns, rounded inputs, subtle shadows
+
+## License
+
+This project is for educational purposes.
 
 ## Join the community
 
